@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="images/pp1.jpg">
+    <title>Messages - by JiwanDev</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <button class="toggle-btn-main" id="toggleBtnMain">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i class="fas fa-cube"></i>
+                    <span class="logo-text">ProNav</span>
+                </div>
+            </div>
+
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">
+                        <i class="fas fa-home"></i>
+                        <span class="nav-text">Dashboard</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="projects.html" class="nav-link">
+                        <i class="fas fa-folder"></i>
+                        <span class="nav-text">Projects</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="analytics.html" class="nav-link">
+                        <i class="fas fa-chart-line"></i>
+                        <span class="nav-text">Analytics</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="team.html" class="nav-link">
+                        <i class="fas fa-users"></i>
+                        <span class="nav-text">Team</span>
+                    </a>
+                </li>
+                <li class="nav-item active">
+                    <a href="messages.html" class="nav-link">
+                        <i class="fas fa-envelope"></i>
+                        <span class="nav-text">Messages</span>
+                        <span class="badge">12</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="calendar.html" class="nav-link">
+                        <i class="fas fa-calendar"></i>
+                        <span class="nav-text">Calendar</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="settings.html" class="nav-link">
+                        <i class="fas fa-cog"></i>
+                        <span class="nav-text">Settings</span>
+                    </a>
+                </li>
+            </ul>
+
+            <div class="sidebar-footer">
+                <div class="user-profile">
+                    <div class="user-avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="user-info">
+                        <span class="user-name">John Doe</span>
+                        <span class="user-role">Administrator</span>
+                    </div>
+                </div>
+                <button class="logout-btn">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Logout</span>
+                </button>
+            </div>
+        </nav>
+
+        <main class="main-content" id="mainContent">
+            <header class="content-header">
+                <h1>Messages</h1>
+                <p>Kelola pesan dan komunikasi Anda</p>
+            </header>
+
+            <div class="content-body">
+                <div class="messages-container">
+                    <div class="message-item unread">
+                        <div class="message-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="message-content">
+                            <div class="message-header">
+                                <h4>Jane Smith</h4>
+                                <span class="message-time">5 min ago</span>
+                            </div>
+                            <p class="message-subject">Update Project Timeline</p>
+                            <p class="message-preview">Hi, I wanted to discuss the updated timeline for the website redesign project...</p>
+                        </div>
+                        <span class="unread-indicator"></span>
+                    </div>
+
+                    <div class="message-item unread">
+                        <div class="message-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="message-content">
+                            <div class="message-header">
+                                <h4>Mike Johnson</h4>
+                                <span class="message-time">1 hour ago</span>
+                            </div>
+                            <p class="message-subject">Code Review Request</p>
+                            <p class="message-preview">Could you please review the latest pull request? I've implemented the new features...</p>
+                        </div>
+                        <span class="unread-indicator"></span>
+                    </div>
+
+                    <div class="message-item">
+                        <div class="message-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="message-content">
+                            <div class="message-header">
+                                <h4>Sarah Williams</h4>
+                                <span class="message-time">3 hours ago</span>
+                            </div>
+                            <p class="message-subject">Design Mockups Ready</p>
+                            <p class="message-preview">The new design mockups are ready for review. Please check them out when you have time...</p>
+                        </div>
+                    </div>
+
+                    <div class="message-item unread">
+                        <div class="message-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="message-content">
+                            <div class="message-header">
+                                <h4>David Brown</h4>
+                                <span class="message-time">Yesterday</span>
+                            </div>
+                            <p class="message-subject">Marketing Campaign Results</p>
+                            <p class="message-preview">Great news! The marketing campaign exceeded our expectations with a 45% increase...</p>
+                        </div>
+                        <span class="unread-indicator"></span>
+                    </div>
+
+                    <div class="message-item">
+                        <div class="message-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="message-content">
+                            <div class="message-header">
+                                <h4>Emily Davis</h4>
+                                <span class="message-time">2 days ago</span>
+                            </div>
+                            <p class="message-subject">Content Calendar Update</p>
+                            <p class="message-preview">I've updated the content calendar for next month. Please review and let me know...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <div class="watermark">by JiwanDev</div>
+
+    <script src="script.js"></script>
+</body>
+</html>

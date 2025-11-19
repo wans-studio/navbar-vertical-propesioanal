@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="images/pp1.jpg">
+    <title>Projects - by JiwanDev</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <button class="toggle-btn-main" id="toggleBtnMain">
+            <i class="fas fa-bars"></i>
+        </button>
+
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i class="fas fa-cube"></i>
+                    <span class="logo-text">ProNav</span>
+                </div>
+            </div>
+
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">
+                        <i class="fas fa-home"></i>
+                        <span class="nav-text">Dashboard</span>
+                    </a>
+                </li>
+                <li class="nav-item active">
+                    <a href="projects.html" class="nav-link">
+                        <i class="fas fa-folder"></i>
+                        <span class="nav-text">Projects</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="analytics.html" class="nav-link">
+                        <i class="fas fa-chart-line"></i>
+                        <span class="nav-text">Analytics</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="team.html" class="nav-link">
+                        <i class="fas fa-users"></i>
+                        <span class="nav-text">Team</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="messages.html" class="nav-link">
+                        <i class="fas fa-envelope"></i>
+                        <span class="nav-text">Messages</span>
+                        <span class="badge">12</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="calendar.html" class="nav-link">
+                        <i class="fas fa-calendar"></i>
+                        <span class="nav-text">Calendar</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="settings.html" class="nav-link">
+                        <i class="fas fa-cog"></i>
+                        <span class="nav-text">Settings</span>
+                    </a>
+                </li>
+            </ul>
+
+            <div class="sidebar-footer">
+                <div class="user-profile">
+                    <div class="user-avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <div class="user-info">
+                        <span class="user-name">John Doe</span>
+                        <span class="user-role">Administrator</span>
+                    </div>
+                </div>
+                <button class="logout-btn">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Logout</span>
+                </button>
+            </div>
+        </nav>
+
+        <main class="main-content" id="mainContent">
+            <header class="content-header">
+                <h1>Projects</h1>
+                <p>Kelola semua proyek Anda di sini</p>
+            </header>
+
+            <div class="content-body">
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-header">
+                            <h3>Website Redesign</h3>
+                            <span class="status-badge in-progress">In Progress</span>
+                        </div>
+                        <p class="project-desc">Redesign website perusahaan dengan tampilan modern</p>
+                        <div class="project-meta">
+                            <span><i class="fas fa-calendar"></i> Due: 15 Des 2024</span>
+                            <span><i class="fas fa-users"></i> 5 Members</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 65%"></div>
+                        </div>
+                        <span class="progress-text">65% Complete</span>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-header">
+                            <h3>Mobile App Development</h3>
+                            <span class="status-badge planning">Planning</span>
+                        </div>
+                        <p class="project-desc">Pengembangan aplikasi mobile untuk iOS dan Android</p>
+                        <div class="project-meta">
+                            <span><i class="fas fa-calendar"></i> Due: 30 Jan 2025</span>
+                            <span><i class="fas fa-users"></i> 8 Members</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 25%"></div>
+                        </div>
+                        <span class="progress-text">25% Complete</span>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-header">
+                            <h3>Marketing Campaign</h3>
+                            <span class="status-badge completed">Completed</span>
+                        </div>
+                        <p class="project-desc">Kampanye marketing digital untuk produk baru</p>
+                        <div class="project-meta">
+                            <span><i class="fas fa-calendar"></i> Completed: 10 Nov 2024</span>
+                            <span><i class="fas fa-users"></i> 3 Members</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 100%"></div>
+                        </div>
+                        <span class="progress-text">100% Complete</span>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-header">
+                            <h3>Database Migration</h3>
+                            <span class="status-badge in-progress">In Progress</span>
+                        </div>
+                        <p class="project-desc">Migrasi database ke infrastruktur cloud baru</p>
+                        <div class="project-meta">
+                            <span><i class="fas fa-calendar"></i> Due: 20 Des 2024</span>
+                            <span><i class="fas fa-users"></i> 4 Members</span>
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 45%"></div>
+                        </div>
+                        <span class="progress-text">45% Complete</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <div class="watermark">by JiwanDev</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
